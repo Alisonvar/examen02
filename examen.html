@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fase 1: Investigación Documental</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+      color: #333;
+      scroll-behavior: smooth;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      overflow-x: hidden;
+    }
+
+    body.dark {
+      background-color: #1e1e1e;
+      color: #f0f0f0;
+    }
+
+    header {
+      background-color: #004080;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 0;
+      margin-top: 10px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    main section {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+      box-sizing: border-box;
+    }
+
+    .galeria {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .galeria img {
+      width: 100%;
+      height: auto;
+      max-width: 400px;
+      border: 2px solid #ccc;
+      transition: transform 0.3s ease;
+    }
+
+    .galeria img:hover {
+      transform: scale(1.05);
+    }
+
+    textarea {
+      width: 100%;
+      max-width: 600px;
+      margin-top: 10px;
+      padding: 10px;
+      box-sizing: border-box;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin-top: 10px;
+      background-color: #004080;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #0066cc;
+    }
+
+    #resultado {
+      margin-top: 20px;
+      font-style: italic;
+      color: #004080;
+    }
+
+    footer {
+      background-color: #eee;
+      text-align: center;
+      padding: 10px;
+      font-size: 14px;
+    }
+
+    #topBtn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: none;
+      background: #004080;
+      color: white;
+      border: none;
+      padding: 10px;
+      cursor: pointer;
+    }
+
+    .fade-in {
+      animation: fadeIn 1s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .galeria {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      textarea, button {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Investigación Documental</h1>
+    <nav>
+      <ul>
+        <li><a href="#contenido">Contenido</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#interactivo">Interacción</a></li>
+        <li><a href="#bibliografia">Bibliografía</a></li>
+      </ul>
+    </nav>
+    <button onclick="toggleTheme()">Cambiar tema</button>
+  </header>
+
+  <main>
+    <section id="contenido" class="fade-in">
+      <h2>¿Qué es la investigación documental?</h2>
+      <p>
+        Servidores Web (Servidores HTTP) 
+El servidor web es el software fundamental que actúa como intermediario entre el cliente (navegador) y la información de la aplicación. </p> <br>
+ <p> Función Esencial: Su tarea principal es escuchar y gestionar las peticiones HTTP (Hypertext Transfer Protocol) provenientes de los navegadores y enviar las respuestas correspondientes, que pueden ser archivos estáticos o contenido dinámico. </p> <br>
+  <p>Protocolo: Utiliza HTTP/HTTPS para toda la comunicación de solicitud y respuesta.
+ Representantes Clave: Apache, Nginx e IIS.</p> <br>
+<p>Lenguajes de Programación del Lado del Servidor (Backend) 
+Son los lenguajes que contienen la lógica de la aplicación y se ejecutan exclusivamente en el entorno del servidor. </p> <br>
+ <p> Función Esencial: Procesar las peticiones dinámicas, ejecutar la lógica de negocio (validaciones, cálculos, autorizaciones) y, crucialmente, interactuar con la Base de Datos. </p> <br>
+ <p>Salida: Generan el código HTML, CSS y JavaScript final que el servidor web entrega al cliente. </p> <br>
+  <p> Representantes Clave: PHP, Python, JavaScript (Node.js) y Java.
+Sistemas Gestores de Bases de Datos (SGBD) 
+Es el software especializado en la administración, organización y almacenamiento persistente de los datos de la aplicación. </p> <br>
+ <p> Función Esencial: Proporcionar un mecanismo eficiente para almacenar, modificar y recuperar grandes volúmenes de datos bajo demanda del lenguaje de servidor. Es la memoria de la aplicación.</p> <br>
+ <p> División Principal: </p> <br>
+   <p`>Relacionales (SQL): Basados en tablas y esquemas fijos, excelentes para datos estructurados y transacciones precisas. </p> <br>
+   <p> No Relacionales (NoSQL): Ofrecen estructuras de datos flexibles (documentos, clave-valor) y alta escalabilidad horizontal.</p> <br>
+ <p>Representantes Clave: MySQL, PostgreSQL, Oracle y MongoDB.
+Interacción Central (Flujo de la Petición) </p> <br>
+ <p> El flujo de trabajo unificado es: </p> <br>
+  <p>* El navegador realiza una Petición HTTP. </p> <br>
+
+<p> * El Servidor HTTP la recibe y ejecuta el Lenguaje de Servidor. </p> <br>
+
+ <p>* El Lenguaje de Servidor consulta y manipula los datos en el SGBD. </p> <br>
+
+ <p>* El Servidor HTTP envía la Respuesta (página web terminada) al navegador.      </p>
+    </section>
+
+ <main>
+    <section id="contenido" class="fade-in">
+      <h2>Modelo cliente servidor </h2>
+      <p>El modelo se define por la forma en que gestiona los recursos y la interacción:
+Distribución de Tareas: </p> <br>
+<p>Existe una división clara de responsabilidades: el servidor sirve y el cliente pide.
+Centralización del Control:</p> <br>
+<p>Los recursos críticos, como las bases de datos y la lógica de negocio, se almacenan en un lugar central (el servidor).
+Esto simplifica la seguridad y garantiza la integridad de los datos. </p> <br>
+<p>Escalabilidad:</p> <br>
+<p>La capacidad del sistema puede aumentarse mejorando o añadiendo más clientes o servidores por separado.
+Contenido del Servidor
+El servidor es un sistema completo que se divide en capas:</p> <br>
+
+<p>Conexión de Base de Datos (DB) </p> <br>
+<p>El servidor de bases de datos es un tipo especializado que gestiona los datos de forma centralizada. </p> <br>
+Servidor de DB: Rol y Funciones </p> <br>
+<p>Rol Principal: Actúa como el Repositorio Centralizado de la información.</p> <br>
+<p>Funciones: Asegurar la integridad y la coherencia de los datos, y gestionar las transacciones de múltiples usuarios al mismo tiempo. </p> <br>
+<p> Proceso de Conexión</p> <br>
+<p>Solicitud: El Cliente envía una solicitud específica (generalmente una consulta SQL) al servidor de DB a través de la red.</p> <br>
+<p>Comunicación: Ambos utilizan un Protocolo de red definido para el intercambio de datos. </p> <br>
+<p>Procesamiento: El Servidor de DB procesa la consulta, accede a la información y verifica permisos.  <p>
+<p>Respuesta: El servidor de DB envía los Resultados de vuelta al cliente para que este los muestre al usuario.  </p> 
+
+    </section>
+
+    <section id="productos" class="fade-in">
+      <h2>Productos de la Fase 1</h2>
+      <div class="galeria">
+        <figure>
+          <img src="mapa conseptual.jpg" alt="Mapa conceptual" loading="lazy" />
+          <figcaption>Mapa conceptual del proceso</figcaption>
+        </figure>
+        <figure>
+          <img src="infografia2.jpg" alt="Infografía del proceso" loading="lazy" />
+          <figcaption>Infografía de la metodología</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="interactivo" class="fade-in">
+      <h2>Agrega tu reflexión</h2>
+      <textarea id="reflexion" placeholder="Escribe tu reflexión aquí..."></textarea>
+      <button onclick="mostrarReflexion()">Mostrar</button>
+      <div id="resultado"></div>
+    </section>
+
+    <section id="bibliografia" class="fade-in">
+      <h2>Links / Bibliografía</h2>
+      <ul>
+        <li><a href= "https://www.ionos.mx/digitalguide/servidores/know-how/modelo-cliente-servidor/" target="_blank">¿Cómo funciona el modelo cliente-servidor?</a></li>
+
+        <li><a href="https://pandorafms.com/es/it-topics/que-es-un-servidor/" target="_blank">¿Qué es un Servidor? Tipos, Funcionamiento y Evolución</a></li>
+
+      <li><a href= "https://blog.infranetworking.com/servidor-base-de-datos/" target="_blank">Servidor Base de Datos</a></li>
+
+
+        <li><a href="https://es.wikipedia.org/wiki/Cliente-servidor" target="_blank">Cliente-servidor
+
+</a></li>
+
+      <li><a href= "https://ewebik.com/base-de-datos/servidor" target="_blank">Servidores de Base de Datos: ¿Qué son? Tipos, características e instalación.</a></li>
+
+  <li><a href= "https://es.wikipedia.org/wiki/Servidor_web" target="_blank">Servidor web
+
+</a></li>
+
+
+        <li><a href="https://www.arsys.es/blog/que-es-servidor-y-tipos-de-servidores" target="_blank">¿Qué es un servidor? Tipos de servidores que debes conocer
+
+</a></li>
+
+      <li><a href= "https://www.stackscale.com/es/blog/top-servidores-web/" target="_blank">¿Cuáles son los servidores web más utilizados?</a></li>
+
+
+
+      </ul>
+    </section>
+  </main>
+
+  
+  <button id="topBtn" onclick="scrollToTop()">↑</button>
+
+  <script>
+    function mostrarReflexion() {
+      const texto = document.getElementById("reflexion").value;
+      const resultado = document.getElementById("resultado");
+
+      if (texto.trim() === "") {
+        resultado.textContent = "Por favor escribe algo antes de mostrar.";
+      } else {
+        resultado.textContent = `Tu reflexión: ${texto}`;
+        localStorage.setItem("reflexionGuardada", texto);
+      }
+    }
+
+    function toggleTheme() {
+      document.body.classList.toggle("dark");
+    }
+
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    window.onscroll = () => {
+      document.getElementById("topBtn").style.display =
+        window.scrollY > 300 ? "block" : "none";
+    };
+
+    window.addEventListener("load", () => {
+      const guardada = localStorage.getItem("reflexionGuardada");
+      if (guardada) {
+        document.getElementById("resultado").textContent =
+          `Tu reflexión guardada: ${guardada}`;
+      }
+
+      let visitas = localStorage.getItem("visitas") || 0;
+      visitas++;
+      localStorage.setItem("visitas", visitas);
+      const contador = document.createElement("p");
+      contador.textContent = `Has visitado esta página ${visitas} veces.`;
+      document.body.appendChild(contador);
+    });
+  </script>
+</body>
+</html>
